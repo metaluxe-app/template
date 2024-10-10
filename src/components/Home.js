@@ -53,18 +53,19 @@ const Home = () => {
         <section className='my-9'>
           <div className='fade-in-section mx-8'>
             <p className="text-p">
-              2-BEDROOM RESIDENCES FROM $1,390,000<br />
-              3-BEDROOM RESIDENCES FROM $3,050,000<br />
+              2-BEDROOM RESIDENCES FROM $999,000<br />
+              3-BEDROOM RESIDENCES FROM $1,100,000<br />
               PENTHOUSE BY APPOINTMENT</p>
           </div>
         </section>
         <section className='my-9'>
           <div className='fade-in-section'>
             <p className="text-p-s">
-              Situated on the final piece of Melbourne’s original <br />
-              waterfront, Seafarers welcomes to the city Australia’s<br />
-              first 1 Hotel and Melbourne’s first international<br />
-              hotel-branded residences.
+              Located on Hervey Bay’s iconic Esplanade, this development  <br />
+              brings  the region's first international hotel-branded <br />
+              residences and a luxury waterfront hotel, offering unparalleled <br />
+              coastal living.
+
             </p>
           </div>
         </section>
@@ -83,10 +84,10 @@ const Home = () => {
           <div className='fade-in-section text-center px-8'>
             <img src="/icons/residences.png" className='m-auto' />
             <p className="text-p-s my-8">
-              Comprising just 114 light-filled, immaculately crafted residences by Carr Design, <br />
-              this landmark development heralds a new era of luxury riverfront living with the <br />
-              five-star amenity and services of the world’s leading sustainable luxury hotel at <br />
-              your door, and everything you love about Melbourne, just a river walk away.
+              Featuring hundreds of meticulously designed, light-filled residences by Mode Design, <br />
+              this landmark development redefines luxury waterfront living. With five-star amenities<br />
+              and sustainable luxury hotel services, all while being steps from Hervey Bay’s finest <br />
+              offerings.
             </p>
             <button className="btn">
               DISCOVER MORE
@@ -147,12 +148,12 @@ const Home = () => {
 
         <section className='my-9'>
           <div className='fade-in-section text-center px-8'>
-            <img src="/icons/hotel.png" className='m-auto' />
+            <h4 className='text-3xl font-extrabold'>Sheraton Hervey Bay Hotel</h4>
             <p className="text-p-s my-8">
-              A Seafarers lifestyle extends far beyond the luxuries of your grand-scale home. <br />
-              As Melbourne’s first international hotel-branded residences, it also places a<br />
-              dedicated team of 200 staff at your service, and gives you access to all the guest<br />
-              amenities and services of Australia’s first 1 Hotel.<br />
+              This exclusive lifestyle goes beyond the luxury of your waterfront home, offering<br />
+              access to world-class amenities and a dedicated team at your service. Enjoy the <br />
+              benefits of Hervey Bay’s first international hotel-branded residences and five-star<br />
+              hotel services.
             </p>
 
             <button className="btn">
@@ -234,7 +235,7 @@ const Home = () => {
         </section>
         <Footer />
       </main>
-    </div>
+    </div >
   );
 };
 
