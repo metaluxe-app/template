@@ -1,6 +1,8 @@
 import React, { useEffect, useState } from 'react';
-import { BrowserRouter as Router, Route, Routes, useLocation } from 'react-router-dom';
-import { Home, Penthouse, Header, Sidebar, Layout } from './components';
+import { BrowserRouter as Router } from 'react-router-dom';
+import { Layout } from './components';
+import "slick-carousel/slick/slick.css";
+import "slick-carousel/slick/slick-theme.css";
 
 function App() {
   const [isSidebarOpen, setIsSidebarOpen] = useState(false);
@@ -30,6 +32,7 @@ function App() {
     <Router>
       <Layout
         toggleSidebar={toggleSidebar}
+        setIsSidebarOpen={setIsSidebarOpen}
         isSidebarOpen={isSidebarOpen}
         isHeaderColorActive={isHeaderColorActive}
       />

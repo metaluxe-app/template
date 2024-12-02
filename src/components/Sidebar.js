@@ -5,7 +5,7 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
   return (
     <>
       <div
-        className={`fixed inset-0 bg-black bg-opacity-50 transition-opacity duration-300 ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
+        className={`fixed inset-0 bg-black bg-opacity-50 transition-opacity duration-300  ${isOpen ? 'opacity-100 visible' : 'opacity-0 invisible'}`}
         onClick={toggleSidebar}
       ></div>
 
@@ -23,17 +23,18 @@ const Sidebar = ({ isOpen, toggleSidebar }) => {
             </svg>
           </button>
         </div>
-        <nav className="space-y-4 mt-9">
-          <Link to="/" className="nav-list" onClick={toggleSidebar}>Residences</Link>
-          <Link to="/penthouse" className="nav-list" onClick={toggleSidebar}>Penthouse</Link>
+        <nav className="space-y-4 mt-16">
+          <Link to="/residences" className="nav-list" onClick={toggleSidebar} reloadDocument>Residences</Link>
+          <Link to="/skyhomes" className="nav-list" onClick={toggleSidebar} reloadDocument>Skyhomes</Link>
 
           <a href="#" className="nav-list" onClick={toggleSidebar}>Sheraton Resort</a>
-          <a href="#" className="nav-list" onClick={toggleSidebar}>Sustanablity</a>
+          <Link to="/restaurants-bars-spa-retail" className="nav-list" onClick={toggleSidebar} reloadDocument>RESTAURANTS / BARS / SPA'S / RETAIL</Link>
           <a href="#" className="nav-list" onClick={toggleSidebar}>Precinct</a>
           <a href="#" className="nav-list" onClick={toggleSidebar}>Amenity</a>
           <a href="#" className="nav-list" onClick={toggleSidebar}>News</a>
           -
-          <a href="#" className="nav-list" onClick={toggleSidebar}>Register</a>
+          <Link to="/register" className="nav-list" onClick={toggleSidebar} reloadDocument>Register Interest</Link>
+          <a href="#" className="nav-list" onClick={toggleSidebar}>Login</a>
 
         </nav>
       </div>

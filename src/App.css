@@ -17,17 +17,66 @@ body.sidebar-open {
   overflow: hidden;
 }
 
+@font-face {
+  font-family: 'AgencyFB';
+  src: url('./assets/fonts/AGENCYB.TTF') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
 .intro {
-  opacity: 0;
   vertical-align: initial;
   left: 50%;
-  -webkit-transform: translateX(-50%);
-  -ms-transform: translateX(-50%);
   transform: translateX(-50%);
   position: absolute;
-  top: 360px;
+  bottom: 190px;
   text-align: center;
-  transition: opacity 5s ease-out, transform 5s ease-out;
+  opacity: 1;
+  animation: fadeOutIn 4s ease-in-out 1 forwards;
+}
+
+@keyframes fadeOutIn {
+  0% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.header {
+  font-family: 'AgencyFB', sans-serif;
+  text-transform: uppercase;
+}
+
+.animate {
+  display: block;
+  height: 0;
+  overflow: hidden;
+  transition: height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  opacity: 0;
+}
+
+.section-about .show-more .animate {
+  height: 90px;
+  opacity: 1;
+}
+
+.section-about .show-more .animate-penthouse {
+  height: 310px;
+}
+
+.intro h1 {
+  font-size: 26px;
+  color: #fff;
+  line-height: 1.43;
+  letter-spacing: .07em;
+  text-transform: uppercase;
 }
 
 .intro.show {
@@ -35,8 +84,7 @@ body.sidebar-open {
 }
 
 .intro_title {
-  margin-bottom: 51px;
-  font-size: 26px;
+  font-size: 20px;
   text-transform: uppercase;
   color: #fff;
   line-height: 1.43;
@@ -105,6 +153,12 @@ nav a {
   transition: .5s;
 }
 
+.section-entry {
+  max-width: 585px;
+  margin: 0 auto;
+  text-align: center;
+}
+
 .text-p {
   font-size: 20px;
   font-weight: 500;
@@ -113,11 +167,14 @@ nav a {
   text-align: center;
 }
 
+
+
 .text-p-s {
   font-size: 22px;
+  letter-spacing: .02em;
+  line-height: 1.3;
+  color: #000;
   font-weight: 300;
-  line-height: 28px;
-  letter-spacing: 0.5px;
   text-align: center;
 }
 
@@ -135,6 +192,21 @@ nav a {
   line-height: 21px;
   text-align: center;
   text-underline-offset: 4px;
+}
+
+.text-p-xxxs {
+  font-weight: 300;
+  font-size: 16px;
+  line-height: 1.3;
+  color: #000;
+  text-align: center;
+}
+
+.text-p-xxs {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 24px;
+  text-align: center;
 }
 
 .title {
@@ -179,6 +251,22 @@ footer h2 {
   letter-spacing: 1.28px;
 }
 
+.section-about h4 {
+  margin-bottom: 13px;
+  text-transform: uppercase;
+  font-weight: 500;
+  letter-spacing: .09em;
+  font-size: 20px;
+}
+
+.section-about p {
+  max-width: 538px;
+  padding-right: 50px;
+  font-size: 16px;
+  font-weight: 400;
+  letter-spacing: .02em;
+}
+
 @keyframes slideInLeft {
   0% {
     transform: translateX(-100%);
@@ -199,6 +287,49 @@ footer h2 {
   animation: slideInLeft 1s ease-out forwards;
 }
 
+.btn-label {
+  padding: 13px 0 0;
+  margin: 0;
+  font-size: 14px;
+  font-weight: 400;
+  font-style: italic;
+  color: #000;
+  letter-spacing: 0;
+}
+
+.btn-color-scheme {
+  min-width: 137px;
+  border: 0;
+  outline: 0;
+  -webkit-box-shadow: none;
+  box-shadow: none;
+  padding: 9px 14px 7px;
+  background: #3c3d3f;
+  line-height: 1.1;
+  font-size: 18px;
+  font-weight: 400;
+  color: #969696;
+  text-align: center;
+  cursor: pointer;
+  text-transform: uppercase;
+  text-decoration: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  letter-spacing: .09em;
+  -webkit-transition: .3s;
+  -o-transition: .3s;
+  transition: .3s;
+}
+
+.btn-color-scheme:hover {
+  background-color: #6f7070;
+}
+
+.btn-color-scheme-white {
+  background: #f9f8f6;
+}
+
 .btn {
   @apply text-p-xs bg-black text-white border py-2 px-6 shadow-md transition-colors duration-300;
 }
@@ -216,7 +347,15 @@ footer h2 {
 }
 
 .flex-center {
-  @apply flex justify-center items-center
+  @apply flex justify-center items-center flex-col md:flex-row
+}
+
+.flex-around {
+  @apply flex justify-around items-center flex-col md:flex-row
+}
+
+.flex-between {
+  @apply flex justify-between items-center flex-col md:flex-row
 }
 
 .border-top {
@@ -227,6 +366,14 @@ footer h2 {
   @apply transition-transform duration-500 ease-in-out transform hover:translate-x-5
 }
 
+.m-img-fixed {
+  margin-top: 80vh;
+}
+
+.info {
+  height: 640px;
+}
+
 @media only screen and (max-width: 600px) {
   section {
     height: auto;
@@ -235,4 +382,252 @@ footer h2 {
   #banner {
     padding-top: 0;
   }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .m-img-fixed {
+    margin-top: 40vh;
+  }
+
+  #hero video {
+    min-width: auto;
+    object-fit: cover;
+    height: 100%;
+    width: 100vh;
+  }
+
+  .info {
+    height: 440px;
+  }
+}
+
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+.scroll {
+  position: absolute;
+  bottom: 98px;
+  text-align: center;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  cursor: pointer;
+  opacity: 0;
+  animation: fadeIn 0.5s ease-in-out 2.3s forwards;
+}
+
+.scroll p {
+  letter-spacing: 1.5px;
+  font-size: 14px;
+}
+
+.arrow {
+  height: 24px;
+  margin: auto;
+  animation: moveUpDown 2s ease-in-out infinite;
+}
+
+@keyframes moveUpDown {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(10px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.fixed-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  /* height: 100vh; */
+  /* background-image: url('./images/101.jpeg'); */
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+}
+
+.slick-dots {
+  bottom: -55px !important;
+  z-index: 99999;
+}
+
+.slick-dots li {
+  width: 10px !important;
+  height: 10px !important;
+  background: #e9e8e4;
+  border: 1px solid #a5a5a5;
+  margin: 0 5px;
+  transition: background-color 0.3s ease;
+}
+
+
+.slick-dots li.slick-active {
+  background: black;
+}
+
+.slick-dots li button:before {
+  top: -5px !important;
+  left: -5px !important;
+  color: transparent !important;
+}
+
+.image-slide {
+  position: relative;
+  height: 674px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.image-container {
+  /* display: flex;
+  width: 100%;
+  height: 100%;
+  position: relative; */
+
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  overflow: hidden;
+  -webkit-transform: translateY(-50%);
+  -ms-transform: translateY(-50%);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.half-image {
+  width: 100%;
+  /* Each half occupies 50% of the width */
+  height: 100%;
+  overflow: hidden;
+  /* Hide the overflow */
+  position: absolute;
+  /* Use absolute positioning */
+}
+
+.bg-half {
+  left: 0;
+  /* Positioning the bgImage on the left */
+}
+
+.overlay-half {
+  right: 0;
+  /* Positioning the overlayImage on the right */
+}
+
+.bg-half img,
+.overlay-half img {
+  height: 100%;
+  width: 200%;
+  /* Each image is twice the width of its container */
+  position: relative;
+  top: 0;
+}
+
+.bg-half img {
+  left: -50%;
+  /* Shift the bgImage left to show its right half */
+}
+
+.overlay-half img {
+  left: 0;
+  /* Show the left half of the overlayImage */
+}
+
+
+.resize {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 50%;
+  overflow: hidden;
+  -webkit-transition: width .6s;
+  -o-transition: width .6s;
+  transition: width .6s;
+}
+
+
+.image-container img {
+  /* width: 100%; */
+  display: block;
+  max-width: none;
+}
+
+.image-items {
+  position: relative;
+  width: 100%;
+  height: auto;
+  padding-top: 132%;
+  -webkit-background-size: cover;
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+}
+
+
+/* checkbox */
+input[type="checkbox"] {
+  visibility: hidden;
+}
+
+input[type="checkbox"]+label {
+  position: relative;
+  padding-left: 30px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+input[type="checkbox"]+label:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20px;
+  height: 20px;
+  background-color: transparent;
+  border: 2px solid black;
+  display: inline-block;
+  box-sizing: border-box;
+}
+
+input[type="checkbox"]:checked+label:before {
+  background-color: transparent;
+  padding: 4px;
+}
+
+input[type="checkbox"]:checked+label:after {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 12px;
+  height: 12px;
+  background-color: #333;
+}
+
+/* checkbox */
+
+.map {
+  position: absolute;
+  left: 0;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 100%;
+  height: 100%;
+  display: inherit;
 }

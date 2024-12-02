@@ -6,18 +6,22 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        'cream': '#e9e8e4'
+        'cream': '#e9e8e4',
+        'green-1': '#455545',
+        'blue-1': '#4c92a3'
       },
       spacing: {
+        '44-1': '10.4rem',
         '9': '4rem',
-        '10': '6rem'
       },
       borderColor: {
         'gray-1': '#707070',
+
       },
       width: {
         'sidebar': '29.7%',
       },
+
     },
   },
   plugins: [],
