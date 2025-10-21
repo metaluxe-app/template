@@ -1,16 +1,16 @@
-import React, { useState } from 'react';
-import Footer from './Footer';
+import React, { useState } from "react";
+import Footer from "./Footer";
 
 const Register = () => {
   const [formData, setFormData] = useState({
-    firstName: '',
-    lastName: '',
-    postcode: '',
-    email: '',
-    mobile: '',
-    hearAbout: '',
-    interest: '',
-    comments: '',
+    firstName: "",
+    lastName: "",
+    postcode: "",
+    email: "",
+    mobile: "",
+    hearAbout: "",
+    interest: "",
+    comments: "",
     updates: false,
   });
 
@@ -18,21 +18,26 @@ const Register = () => {
     const { name, value, type, checked } = e.target;
     setFormData((prevData) => ({
       ...prevData,
-      [name]: type === 'checkbox' ? checked : value,
+      [name]: type === "checkbox" ? checked : value,
     }));
   };
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log('Form data:', formData);
+    console.log("Form data:", formData);
     // Add your form submission logic here
   };
 
   return (
     <div className="bg-cream">
       <div className="max-w-4xl mx-auto pt-32">
-        <p className='text-center text-2xl	tracking-wider'>Register interest for first access to designs and pricing when released</p>
-        <h1 className='text-center my-12 text-2xl font-bold'>REGISTRATION OF INTEREST</h1>
+        <p className="text-center text-2xl	tracking-wider">
+          Register interest for first access to designs and pricing when
+          released
+        </p>
+        <h1 className="text-center my-12 text-2xl font-bold">
+          REGISTRATION OF INTEREST
+        </h1>
         <form onSubmit={handleSubmit} className="border-black border-t-2 pt-4">
           {/* First and Last Name */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-3">
@@ -47,7 +52,7 @@ const Register = () => {
                 required
               />
             </div>
-            <div className='mb-3'>
+            <div className="mb-3">
               <input
                 type="text"
                 name="lastName"
@@ -73,7 +78,7 @@ const Register = () => {
                 required
               />
             </div>
-            <div className='mb-3'>
+            <div className="mb-3">
               <input
                 type="email"
                 name="email"
@@ -99,7 +104,7 @@ const Register = () => {
                 required
               />
             </div>
-            <div className='mb-3'>
+            <div className="mb-3">
               <input
                 type="text"
                 name="hearAbout"
@@ -114,7 +119,9 @@ const Register = () => {
 
           {/* What are you interested in? */}
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-3">
-            <label htmlFor="interest" className="sr-only">What are you interested in? *</label>
+            <label htmlFor="interest" className="sr-only">
+              What are you interested in? *
+            </label>
             <select
               name="interest"
               id="interest"
@@ -123,12 +130,24 @@ const Register = () => {
               onChange={handleChange}
               required
             >
-              <option value="" disabled>What are you interested in? </option>
-              <option value="1-bedroom residences">1 bedroom residences from 50m²</option>
-              <option value="2-bedroom residences">2 bedroom residences from 70m²</option>
-              <option value="3-bedroom residences">3 bedroom residences from 100m²</option>
-              <option value="The Sky Homes Collection">Sky Homes from 125m²</option>
-              <option value="Commerical Leasing Enquiries">Commerical Leasing Enquiries</option>
+              <option value="" disabled>
+                What are you interested in?{" "}
+              </option>
+              <option value="1-bedroom residences">
+                1 bedroom residences from 50m²
+              </option>
+              <option value="2-bedroom residences">
+                2 bedroom residences from 70m²
+              </option>
+              <option value="3-bedroom residences">
+                3 bedroom residences from 100m²
+              </option>
+              <option value="The Sky Homes Collection">
+                Sky Homes from 125m²
+              </option>
+              <option value="Commerical Leasing Enquiries">
+                Commerical Leasing Enquiries
+              </option>
             </select>
           </div>
           <div className="w-full border-b border-black bg-transparent focus:outline-none border-b-2 py-4 placeholder-black mb-3"></div>
@@ -156,14 +175,14 @@ const Register = () => {
             <label for="agree" />
             <div className="text-p-xxs">
               By ticking this box you are acknowledging that you are happy to
-              receive updates regarding Seascapes and the project's developer, Riverlee,
-              from time-to-time.
+              receive updates regarding Paint Factory and the project's
+              developer, from time-to-time.
             </div>
           </div>
 
           {/* Privacy Notice */}
           <div className="text-p-xxs text-center mt-8 mb-20">
-            By clicking Submit you consent to our{' '}
+            By clicking Submit you consent to our{" "}
             <a href="#" className="underline">
               Privacy Policy
             </a>
@@ -171,7 +190,7 @@ const Register = () => {
           </div>
 
           {/* Submit Button */}
-          <div className='w-100 text-center'>
+          <div className="w-100 text-center">
             <button
               type="submit"
               className="text-black  mb-56 px-3 text-lg font-semibold border-black border-b-2 pt-4 tracking-wider	"

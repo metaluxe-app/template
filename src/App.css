@@ -18,8 +18,8 @@ body.sidebar-open {
 }
 
 @font-face {
-  font-family: 'AgencyFB';
-  src: url('./assets/fonts/AGENCYB.TTF') format('truetype');
+  font-family: "AgencyFB";
+  src: url("./assets/fonts/AGENCYB.TTF") format("truetype");
   font-weight: normal;
   font-style: normal;
 }
@@ -50,7 +50,7 @@ body.sidebar-open {
 }
 
 .header {
-  font-family: 'AgencyFB', sans-serif;
+  font-family: "AgencyFB", sans-serif;
   text-transform: uppercase;
 }
 
@@ -58,7 +58,8 @@ body.sidebar-open {
   display: block;
   height: 0;
   overflow: hidden;
-  transition: height 0.4s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  transition: height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
   opacity: 0;
 }
 
@@ -75,7 +76,7 @@ body.sidebar-open {
   font-size: 26px;
   color: #fff;
   line-height: 1.43;
-  letter-spacing: .07em;
+  letter-spacing: 0.07em;
   text-transform: uppercase;
 }
 
@@ -88,7 +89,7 @@ body.sidebar-open {
   text-transform: uppercase;
   color: #fff;
   line-height: 1.43;
-  letter-spacing: .07em;
+  letter-spacing: 0.07em;
 }
 
 .shell {
@@ -121,11 +122,10 @@ em {
   font-style: italic;
 }
 
-
 #hero video {
-  height: 56.25vw;
-  min-height: 100vh;
-  min-width: 177.77vh;
+  height: 100vh;
+  width: 100%;
+  object-fit: cover;
 }
 
 .banner_slide {
@@ -145,12 +145,12 @@ nav a {
   font-weight: 500;
   font-style: normal;
   line-height: 34px;
-  letter-spacing: .09em;
+  letter-spacing: 0.09em;
   text-decoration: none;
   font-size: 25px;
-  -webkit-transition: .5s;
-  -o-transition: .5s;
-  transition: .5s;
+  -webkit-transition: 0.5s;
+  -o-transition: 0.5s;
+  transition: 0.5s;
 }
 
 .section-entry {
@@ -167,11 +167,9 @@ nav a {
   text-align: center;
 }
 
-
-
 .text-p-s {
   font-size: 22px;
-  letter-spacing: .02em;
+  letter-spacing: 0.02em;
   line-height: 1.3;
   color: #000;
   font-weight: 300;
@@ -255,7 +253,7 @@ footer h2 {
   margin-bottom: 13px;
   text-transform: uppercase;
   font-weight: 500;
-  letter-spacing: .09em;
+  letter-spacing: 0.09em;
   font-size: 20px;
 }
 
@@ -264,7 +262,7 @@ footer h2 {
   padding-right: 50px;
   font-size: 16px;
   font-weight: 400;
-  letter-spacing: .02em;
+  letter-spacing: 0.02em;
 }
 
 @keyframes slideInLeft {
@@ -316,10 +314,10 @@ footer h2 {
   -webkit-appearance: none;
   -moz-appearance: none;
   appearance: none;
-  letter-spacing: .09em;
-  -webkit-transition: .3s;
-  -o-transition: .3s;
-  transition: .3s;
+  letter-spacing: 0.09em;
+  -webkit-transition: 0.3s;
+  -o-transition: 0.3s;
+  transition: 0.3s;
 }
 
 .btn-color-scheme:hover {
@@ -339,31 +337,31 @@ footer h2 {
 }
 
 .btn-gray {
-  @apply text-p-xs bg-cream border py-2 px-6 shadow-md text-black btn-typography
+  @apply text-p-xs bg-cream border py-2 px-6 shadow-md text-black btn-typography;
 }
 
 .btn-gray:hover {
-  @apply bg-black text-white border-white
+  @apply bg-black text-white border-white;
 }
 
 .flex-center {
-  @apply flex justify-center items-center flex-col md:flex-row
+  @apply flex justify-center items-center flex-col md:flex-row;
 }
 
 .flex-around {
-  @apply flex justify-around items-center flex-col md:flex-row
+  @apply flex justify-around items-center flex-col md:flex-row;
 }
 
 .flex-between {
-  @apply flex justify-between items-center flex-col md:flex-row
+  @apply flex justify-between items-center flex-col md:flex-row;
 }
 
 .border-top {
-  @apply border-t border-gray-1 text-center
+  @apply border-t border-gray-1 text-center;
 }
 
 .nav-list {
-  @apply transition-transform duration-500 ease-in-out transform hover:translate-x-5
+  @apply transition-transform duration-500 ease-in-out transform hover:translate-x-5;
 }
 
 .m-img-fixed {
@@ -391,18 +389,10 @@ footer h2 {
     margin-top: 40vh;
   }
 
-  #hero video {
-    min-width: auto;
-    object-fit: cover;
-    height: 100%;
-    width: 100vh;
-  }
-
   .info {
     height: 440px;
   }
 }
-
 
 @keyframes fadeIn {
   to {
@@ -452,8 +442,6 @@ footer h2 {
   top: 0;
   left: 0;
   width: 100%;
-  /* height: 100vh; */
-  /* background-image: url('./images/101.jpeg'); */
   background-size: cover;
   background-position: center;
   z-index: -1;
@@ -472,7 +460,6 @@ footer h2 {
   margin: 0 5px;
   transition: background-color 0.3s ease;
 }
-
 
 .slick-dots li.slick-active {
   background: black;
@@ -547,7 +534,6 @@ footer h2 {
   /* Show the left half of the overlayImage */
 }
 
-
 .resize {
   position: absolute;
   top: 0;
@@ -555,11 +541,10 @@ footer h2 {
   height: 100%;
   width: 50%;
   overflow: hidden;
-  -webkit-transition: width .6s;
-  -o-transition: width .6s;
-  transition: width .6s;
+  -webkit-transition: width 0.6s;
+  -o-transition: width 0.6s;
+  transition: width 0.6s;
 }
-
 
 .image-container img {
   /* width: 100%; */
@@ -578,20 +563,19 @@ footer h2 {
   background-repeat: no-repeat;
 }
 
-
 /* checkbox */
 input[type="checkbox"] {
   visibility: hidden;
 }
 
-input[type="checkbox"]+label {
+input[type="checkbox"] + label {
   position: relative;
   padding-left: 30px;
   cursor: pointer;
   font-size: 16px;
 }
 
-input[type="checkbox"]+label:before {
+input[type="checkbox"] + label:before {
   content: "";
   position: absolute;
   left: 0;
@@ -604,12 +588,12 @@ input[type="checkbox"]+label:before {
   box-sizing: border-box;
 }
 
-input[type="checkbox"]:checked+label:before {
+input[type="checkbox"]:checked + label:before {
   background-color: transparent;
   padding: 4px;
 }
 
-input[type="checkbox"]:checked+label:after {
+input[type="checkbox"]:checked + label:after {
   content: "";
   position: absolute;
   left: 4px;
